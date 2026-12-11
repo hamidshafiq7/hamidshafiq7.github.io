@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#06080b" />
+  <meta name="color-scheme" content="dark" />
+  <title>Hamid Shafiq | Cybersecurity Researcher, Penetration Tester &amp; CTF Player</title>
+  <meta name="description" content="Hamid Shafiq (HamidShafiq7) is a BS Cybersecurity student at University of Haripur, penetration tester, CTF competitor with Team 0UTL4W3D, and hardware hacker." />
+  <meta name="keywords" content="Hamid Shafiq, HamidShafiq7, cybersecurity, penetration testing, ethical hacking, CTF, 0UTL4W3D, network security, malware analysis, hardware hacking, University of Haripur, Pakistan" />
+  <meta name="author" content="Hamid Shafiq" />
+  <link rel="canonical" href="https://hamidshafiq7.github.io/" />
+
+  <meta property="og:title" content="Hamid Shafiq | Cybersecurity Researcher &amp; Penetration Tester" />
+  <meta property="og:description" content="Offensive security, network analysis, CTF operations, and hardware implants from the ground up." />
+  <meta property="og:url" content="https://hamidshafiq7.github.io/" />
+  <meta property="og:site_name" content="Hamid Shafiq" />
+  <meta property="og:type" content="profile" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+  <!-- Depth-Layered Cybersecurity Text Rain Background -->
+  <canvas id="cyber-rain" aria-hidden="true"></canvas>
+
+  <!-- Navigation Header -->
+  <header id="navHeader" class="nav-header">
+    <nav class="container nav-bar" aria-label="Primary Navigation">
+      <a href="#top" class="nav-brand" aria-label="Hamid Shafiq Home">
+        <span class="brand-mark">HS7</span>
+        <span class="brand-text">HamidShafiq7</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#certs" class="nav-link">Certs</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="/resume/" class="btn btn-ghost nav-resume-btn">Résumé</a>
+        <button id="navBurger" class="nav-burger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#work" class="mobile-link">Work</a>
+      <a href="#certs" class="mobile-link">Certs</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="/resume/" class="mobile-link">Résumé</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <p class="eyebrow hero-eyebrow">Penetration Tester · CTF Competitor · Hardware Hacker</p>
+          <h1 class="display hero-title">
+            <span>Hamid</span><br />
+            <span class="accent">Shafiq</span>
+          </h1>
+          <p class="hero-lead">
+            I break systems and I harden them. Offensive security and network exploitation on one side, security tooling and hardware implants on the other.
+          </p>
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">View Work <span aria-hidden="true">↓</span></a>
+            <a href="#contact" class="btn btn-ghost">Get in touch</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/HamidShafiq7" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span class="hero-sep"></span>
+            <a href="https://www.linkedin.com/in/hamidshafiq/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span class="hero-sep"></span>
+            <a href="/resume/">Résumé</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="terminal-window" aria-label="Interactive terminal preview">
+            <div class="terminal-bar">
+              <span class="terminal-dot" data-c="r"></span>
+              <span class="terminal-dot" data-c="y"></span>
+              <span class="terminal-dot" data-c="g"></span>
+              <span class="terminal-title">hamid@kali — bash</span>
+            </div>
+            <div class="terminal-body">
+              <p class="terminal-line">
+                <span class="terminal-prompt">hamid@kali</span><span class="terminal-path">:~$</span> whoami
+              </p>
+              <p class="terminal-out">Hamid Shafiq · BS Cyber Security (UOH '28)</p>
+              <p class="terminal-line">
+                <span class="terminal-prompt">hamid@kali</span><span class="terminal-path">:~$</span> cat mission.txt
+              </p>
+              <p class="terminal-out">Understand. Break. Secure. Repeat.</p>
+              <p class="terminal-line">
+                <span class="terminal-prompt">hamid@kali</span><span class="terminal-path">:~$</span> cat role.txt
+              </p>
+              <p class="terminal-typed">
+                <span class="terminal-arrow">&gt;</span>
+                <span id="terminal-typed-text">Penetration Tester</span><span class="terminal-cursor"></span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero-scroll" aria-label="Scroll to about">
+        <span class="hero-scroll-line"></span>
+        scroll
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-left reveal">
+            <p class="eyebrow">About</p>
+            <h2 class="h2" style="margin-top: 16px;">I break things and build defenses.</h2>
+          </div>
+
+          <div class="reveal">
+            <p class="about-para">
+              I'm <strong>Hamid Shafiq</strong>, a BS Cybersecurity student at the <strong>University of Haripur</strong> specializing in offensive security and defensive engineering. On the offensive side I focus on <span class="about-hl">network penetration testing</span>, <span class="about-hl">web exploitation</span>, and <span class="about-hl">OSINT reconnaissance</span>. On the engineering side I build custom packet sniffers, security toolkits, and <span class="about-hl">hardware attack implants</span> in Python and C++.
+            </p>
+            <p class="about-para">
+              I hold the <strong>Google Cybersecurity</strong> Professional Certificate, <strong>CompTIA Security+</strong>, <strong>Fortinet Network Security</strong> and <strong>Linux Foundation (LFS-101)</strong> credentials, compete in CTFs with Team <strong>0UTL4W3D</strong>, and run malware and traffic simulations in isolated Kali Linux labs. View my full technical background on my <a href="/resume/">résumé</a>.
+            </p>
+
+            <div class="about-facts-wrap">
+              <dl class="about-facts">
+                <div class="about-fact">
+                  <dt>Discipline</dt>
+                  <dd>Offensive Sec, NetSec, Hardware</dd>
+                </div>
+                <div class="about-fact">
+                  <dt>Certifications</dt>
+                  <dd>Google Cybersecurity, CompTIA Security+, Fortinet, LFS-101</dd>
+                </div>
+                <div class="about-fact">
+                  <dt>CTF Team</dt>
+                  <dd>0UTL4W3D · picoCTF &amp; Regionals</dd>
+                </div>
+                <div class="about-fact">
+                  <dt>Based in</dt>
+                  <dd>Wah Cantt / Haripur, Pakistan</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Skills</p>
+          <h2 class="h2">What I bring to an engagement.</h2>
+        </div>
+
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <div class="skill-group-head">
+              <span class="skill-num">01</span>
+              <h3 class="skill-group-title">Network Security</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">Packet Capture &amp; Deep Traffic Analysis</li>
+              <li class="skill-item">Wireshark, Scapy &amp; Raw Sockets</li>
+              <li class="skill-item">Nmap Reconnaissance &amp; Port Enumeration</li>
+              <li class="skill-item">TCP/IP Architecture &amp; Protocol Exploitation</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-head">
+              <span class="skill-num">02</span>
+              <h3 class="skill-group-title">Penetration Testing &amp; OSINT</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">Web Application Exploitation (OWASP Top 10)</li>
+              <li class="skill-item">Burp Suite &amp; Metasploit Framework</li>
+              <li class="skill-item">OSINT (Shodan, Maltego, theHarvester)</li>
+              <li class="skill-item">Structured Vulnerability Assessment &amp; Reporting</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-head">
+              <span class="skill-num">03</span>
+              <h3 class="skill-group-title">Malware &amp; Reverse Engineering</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">Static &amp; Dynamic Binary Analysis</li>
+              <li class="skill-item">x86 Assembly &amp; Low-Level C Internals</li>
+              <li class="skill-item">MBR Behavior &amp; Ransomware Lab Simulation</li>
+              <li class="skill-item">Log Forensics &amp; Threat Detection</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <div class="skill-group-head">
+              <span class="skill-num">04</span>
+              <h3 class="skill-group-title">Hardware &amp; Systems Engineering</h3>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">Arduino &amp; ESP32 Embedded Implants</li>
+              <li class="skill-item">HID Keystroke Injection Payloads</li>
+              <li class="skill-item">Python, C++17, Bash &amp; Linux Internals</li>
+              <li class="skill-item">Flask, MySQL/MariaDB &amp; Database Security</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Selected Repositories Section -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="work-head reveal">
+          <div class="section-head" style="margin-bottom: 0;">
+            <p class="eyebrow">Work</p>
+            <h2 class="h2">Selected repositories.</h2>
+          </div>
+          <p class="work-statline">
+            <span id="gh-repo-count">6 featured tools</span>
+            <span class="work-dot-sep"></span>
+            <span id="gh-follower-count">Team 0UTL4W3D</span>
+            <span class="work-dot-sep"></span>
+            <span>@HamidShafiq7</span>
+          </p>
+        </div>
+
+        <div class="work-grid reveal">
+          <a href="https://github.com/hamidshafiq7/cyberkit" target="_blank" rel="noopener noreferrer" class="card work-repo">
+            <div class="work-repo-top">
+              <span class="work-repo-icon">&gt;_</span>
+              <h3 class="work-repo-name">CyberKit</h3>
+              <span class="work-repo-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="work-repo-desc">
+              3-in-1 security utility featuring an entropy-based password strength analyzer, cryptographic hash generator, and Caesar cipher engine with zero external dependencies.
+            </p>
+            <div class="work-repo-meta">
+              <span class="work-lang"><span class="work-dot" style="background: #3572A5;"></span>Python</span>
+              <span>HTML</span>
+              <span>3-in-1 Kit</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/hamidshafiq7/Basic-Network-Sniffer" target="_blank" rel="noopener noreferrer" class="card work-repo">
+            <div class="work-repo-top">
+              <span class="work-repo-icon">&gt;_</span>
+              <h3 class="work-repo-name">Basic-Network-Sniffer</h3>
+              <span class="work-repo-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="work-repo-desc">
+              Real-time network packet sniffer built with Scapy and raw sockets to capture, dissect, and inspect live TCP, UDP, ICMP, DNS, and ARP traffic.
+            </p>
+            <div class="work-repo-meta">
+              <span class="work-lang"><span class="work-dot" style="background: #3572A5;"></span>Python</span>
+              <span>Scapy</span>
+              <span>NetSec</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/HamidShafiq7" target="_blank" rel="noopener noreferrer" class="card work-repo">
+            <div class="work-repo-top">
+              <span class="work-repo-icon">&gt;_</span>
+              <h3 class="work-repo-name">SOCbox</h3>
+              <span class="work-repo-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="work-repo-desc">
+              Four-module Security Operations toolkit combining a recon port scanner, phishing header analyzer, cryptographic hash suite, and cipher encoder.
+            </p>
+            <div class="work-repo-meta">
+              <span class="work-lang"><span class="work-dot" style="background: #3572A5;"></span>Python</span>
+              <span>HTML</span>
+              <span>SOC Toolkit</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/hamidshafiq7/GPA-Calculator" target="_blank" rel="noopener noreferrer" class="card work-repo">
+            <div class="work-repo-top">
+              <span class="work-repo-icon">&gt;_</span>
+              <h3 class="work-repo-name">GPA-Calculator</h3>
+              <span class="work-repo-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="work-repo-desc">
+              University of Haripur GPA management system powered by a modular terminal-based C++17 calculation engine and clean web interface.
+            </p>
+            <div class="work-repo-meta">
+              <span class="work-lang"><span class="work-dot" style="background: #f34b7d;"></span>C++17</span>
+              <span>HTML</span>
+              <span>UOH</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/hamidshafiq7/Event-Management" target="_blank" rel="noopener noreferrer" class="card work-repo">
+            <div class="work-repo-top">
+              <span class="work-repo-icon">&gt;_</span>
+              <h3 class="work-repo-name">Event-Management</h3>
+              <span class="work-repo-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="work-repo-desc">
+              Full-stack Flask and MariaDB/MySQL operations DBMS automating bookings, venue allocation, resource tracking, and dynamic financial valuations.
+            </p>
+            <div class="work-repo-meta">
+              <span class="work-lang"><span class="work-dot" style="background: #3572A5;"></span>Python</span>
+              <span>Flask</span>
+              <span>MySQL</span>
+            </div>
+          </a>
+
+          <a href="https://github.com/hamidshafiq7/scientific-calculator" target="_blank" rel="noopener noreferrer" class="card work-repo">
+            <div class="work-repo-top">
+              <span class="work-repo-icon">&gt;_</span>
+              <h3 class="work-repo-name">scientific-calculator</h3>
+              <span class="work-repo-arrow" aria-hidden="true">↗</span>
+            </div>
+            <p class="work-repo-desc">
+              Multi-file C++17 scientific calculator engineered with object-oriented architecture, advanced mathematical operations, and live web UI.
+            </p>
+            <div class="work-repo-meta">
+              <span class="work-lang"><span class="work-dot" style="background: #f34b7d;"></span>C++17</span>
+              <span>OOP</span>
+              <span>HTML</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="work-more reveal">
+          <a href="https://github.com/HamidShafiq7" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">View all on GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certs" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Credentials</p>
+          <h2 class="h2">Certifications &amp; training.</h2>
+        </div>
+
+        <div class="certs-grid reveal">
+          <div class="cert-card has-preview">
+            <button type="button" class="cert-thumb" data-cert-src="/assets/certs/cyber-security-technology-governance.jpg" data-cert-title="Cyber Security: Technology and Governance" data-cert-verify="https://coursera.org/verify/specialization/H6HGSMB5CJ6O" aria-label="Preview Cyber Security: Technology and Governance certificate">
+              <img src="/assets/certs/cyber-security-technology-governance-thumb.jpg" alt="" loading="lazy" width="110" height="85" />
+            </button>
+            <div class="cert-body">
+              <div class="cert-badge">Univ. of London · Royal Holloway</div>
+              <div class="cert-title">Cyber Security: Technology and Governance</div>
+              <div class="cert-issuer">University of London (Coursera) · 4-course specialization</div>
+              <div class="cert-links">
+                <button type="button" class="cert-link" data-cert-src="/assets/certs/cyber-security-technology-governance.jpg" data-cert-title="Cyber Security: Technology and Governance" data-cert-verify="https://coursera.org/verify/specialization/H6HGSMB5CJ6O">Preview</button>
+                <a class="cert-link" href="https://coursera.org/verify/specialization/H6HGSMB5CJ6O" target="_blank" rel="noopener">Verify</a>
+              </div>
+            </div>
+            <span class="cert-year">DEC 2026</span>
+          </div>
+
+          <div class="cert-card has-preview">
+            <button type="button" class="cert-thumb" data-cert-src="/assets/certs/google-cybersecurity.jpg" data-cert-title="Google Cybersecurity Professional Certificate" data-cert-verify="https://coursera.org/verify/professional-cert/GY8GSJTCHF78" aria-label="Preview Google Cybersecurity Professional Certificate certificate">
+              <img src="/assets/certs/google-cybersecurity-thumb.jpg" alt="" loading="lazy" width="110" height="85" />
+            </button>
+            <div class="cert-body">
+              <div class="cert-badge">Google Cybersecurity</div>
+              <div class="cert-title">Google Cybersecurity Professional Certificate</div>
+              <div class="cert-issuer">Google (Coursera) · 9 courses</div>
+              <div class="cert-links">
+                <button type="button" class="cert-link" data-cert-src="/assets/certs/google-cybersecurity.jpg" data-cert-title="Google Cybersecurity Professional Certificate" data-cert-verify="https://coursera.org/verify/professional-cert/GY8GSJTCHF78">Preview</button>
+                <a class="cert-link" href="https://coursera.org/verify/professional-cert/GY8GSJTCHF78" target="_blank" rel="noopener">Verify</a>
+              </div>
+            </div>
+            <span class="cert-year">NOV 2026</span>
+          </div>
+
+          <div class="cert-card has-preview">
+            <button type="button" class="cert-thumb" data-cert-src="/assets/certs/sap-crystal-reports-2020.jpg" data-cert-title="SAP Crystal Reports 2020 Mastery" data-cert-verify="https://coursera.org/verify/specialization/PCTGEOW5M3MI" aria-label="Preview SAP Crystal Reports 2020 Mastery certificate">
+              <img src="/assets/certs/sap-crystal-reports-2020-thumb.jpg" alt="" loading="lazy" width="110" height="85" />
+            </button>
+            <div class="cert-body">
+              <div class="cert-badge">SAP Crystal Reports</div>
+              <div class="cert-title">SAP Crystal Reports 2020 Mastery</div>
+              <div class="cert-issuer">Logical Operations (Coursera) · 4-course specialization</div>
+              <div class="cert-links">
+                <button type="button" class="cert-link" data-cert-src="/assets/certs/sap-crystal-reports-2020.jpg" data-cert-title="SAP Crystal Reports 2020 Mastery" data-cert-verify="https://coursera.org/verify/specialization/PCTGEOW5M3MI">Preview</button>
+                <a class="cert-link" href="https://coursera.org/verify/specialization/PCTGEOW5M3MI" target="_blank" rel="noopener">Verify</a>
+              </div>
+            </div>
+            <span class="cert-year">JUL 2026</span>
+          </div>
+
+          <div class="cert-card has-preview">
+            <button type="button" class="cert-thumb" data-cert-src="/assets/certs/iot-for-everyone.jpg" data-cert-title="IoT for Everyone" data-cert-verify="https://coursera.org/verify/JRX0LBNVE5AC" aria-label="Preview IoT for Everyone certificate">
+              <img src="/assets/certs/iot-for-everyone-thumb.jpg" alt="" loading="lazy" width="110" height="85" />
+            </button>
+            <div class="cert-body">
+              <div class="cert-badge">IoT for Everyone</div>
+              <div class="cert-title">IoT for Everyone</div>
+              <div class="cert-issuer">UET Peshawar, HEC Pakistan (Coursera)</div>
+              <div class="cert-links">
+                <button type="button" class="cert-link" data-cert-src="/assets/certs/iot-for-everyone.jpg" data-cert-title="IoT for Everyone" data-cert-verify="https://coursera.org/verify/JRX0LBNVE5AC">Preview</button>
+                <a class="cert-link" href="https://coursera.org/verify/JRX0LBNVE5AC" target="_blank" rel="noopener">Verify</a>
+              </div>
+            </div>
+            <span class="cert-year">JUL 2026</span>
+          </div>
+
+          <div class="cert-card has-preview">
+            <button type="button" class="cert-thumb" data-cert-src="/assets/certs/fortinet-network-security.jpg" data-cert-title="Fortinet Network Security" data-cert-verify="https://coursera.org/verify/specialization/6ZRNEXY1MSKS" aria-label="Preview Fortinet Network Security certificate">
+              <img src="/assets/certs/fortinet-network-security-thumb.jpg" alt="" loading="lazy" width="110" height="85" />
+            </button>
+            <div class="cert-body">
+              <div class="cert-badge">Fortinet Network Security</div>
+              <div class="cert-title">Fortinet Network Security</div>
+              <div class="cert-issuer">Fortinet (Coursera) · 5-course specialization</div>
+              <div class="cert-links">
+                <button type="button" class="cert-link" data-cert-src="/assets/certs/fortinet-network-security.jpg" data-cert-title="Fortinet Network Security" data-cert-verify="https://coursera.org/verify/specialization/6ZRNEXY1MSKS">Preview</button>
+                <a class="cert-link" href="https://coursera.org/verify/specialization/6ZRNEXY1MSKS" target="_blank" rel="noopener">Verify</a>
+              </div>
+            </div>
+            <span class="cert-year">JUL 2026</span>
+          </div>
+
+          <div class="cert-card">
+            <div>
+              <div class="cert-badge">CompTIA Security+ (SY0-701)</div>
+              <div class="cert-title">Information Security &amp; Threat Management</div>
+              <div class="cert-issuer">Infosec (Coursera)</div>
+            </div>
+            <span class="cert-year">JUN 2026</span>
+          </div>
+
+          <div class="cert-card">
+            <div>
+              <div class="cert-badge">OPSWAT ICIP</div>
+              <div class="cert-title">Introduction to Critical Infrastructure Protection</div>
+              <div class="cert-issuer">OPSWAT Academy</div>
+            </div>
+            <span class="cert-year">APR 2026</span>
+          </div>
+
+          <div class="cert-card">
+            <div>
+              <div class="cert-badge">Linux Foundation · LFS-101</div>
+              <div class="cert-title">Introduction to Linux &amp; System Administration</div>
+              <div class="cert-issuer">The Linux Foundation</div>
+            </div>
+            <span class="cert-year">SEP 2025</span>
+          </div>
+
+          <div class="cert-card">
+            <div>
+              <div class="cert-badge">CourseStack Cyber Defense</div>
+              <div class="cert-title">Foundations of Log Analysis for Cyber Defense</div>
+              <div class="cert-issuer">CourseStack, Inc</div>
+            </div>
+            <span class="cert-year">SEP 2025</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-wrap reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="contact-big">
+            Let's break something,<br />
+            <span class="accent">then secure it.</span>
+          </h2>
+          <p class="contact-sub">
+            Reach out for security research, penetration testing collaborations, or a CTF team up. Fastest way to reach me is email.
+          </p>
+          <div class="contact-cta">
+            <a href="mailto:thehamidfr@gmail.com" class="btn btn-primary">thehamidfr@gmail.com</a>
+            <a href="/resume/" class="btn btn-ghost">Read my résumé</a>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://hamidshafiq7.github.io" target="_blank" rel="noopener noreferrer" class="contact-social">
+              <span class="contact-social-label">Website</span>
+              <span class="contact-social-value">hamidshafiq7.github.io</span>
+            </a>
+            <a href="/resume/" class="contact-social">
+              <span class="contact-social-label">Résumé</span>
+              <span class="contact-social-value">View full CV</span>
+            </a>
+            <a href="mailto:thehamidfr@gmail.com" class="contact-social">
+              <span class="contact-social-label">Email</span>
+              <span class="contact-social-value">thehamidfr@gmail.com</span>
+            </a>
+            <a href="https://github.com/HamidShafiq7" target="_blank" rel="noopener noreferrer" class="contact-social">
+              <span class="contact-social-label">GitHub</span>
+              <span class="contact-social-value">HamidShafiq7</span>
+            </a>
+            <a href="https://www.linkedin.com/in/hamidshafiq/" target="_blank" rel="noopener noreferrer" class="contact-social">
+              <span class="contact-social-label">LinkedIn</span>
+              <span class="contact-social-value">hamidshafiq</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <hr class="divider" />
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">HamidShafiq7</span>
+        <span class="footer-muted">© 2026 Hamid Shafiq · BS Cybersecurity, University of Haripur.</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/HamidShafiq7" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/hamidshafiq/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="/resume/">Résumé</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <dialog class="cert-dialog" id="cert-dialog" aria-labelledby="cert-dialog-title">
+    <div class="cert-dialog-head">
+      <h3 class="cert-dialog-title" id="cert-dialog-title"></h3>
+      <button type="button" class="cert-dialog-close" data-cert-close aria-label="Close preview">&times;</button>
+    </div>
+    <img class="cert-dialog-img" id="cert-dialog-img" src="" alt="" />
+    <div class="cert-dialog-foot">
+      <a class="cert-link" id="cert-dialog-verify" href="#" target="_blank" rel="noopener">Verify on Coursera</a>
+    </div>
+  </dialog>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>
