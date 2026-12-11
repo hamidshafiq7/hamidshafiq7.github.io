@@ -1,4 +1,4 @@
-# Hamid Shafiq — Cybersecurity Portfolio (`hamidshafiq7.github.io`)
+# Hamid Shafiq — Cybersecurity Portfolio (`[hamidshafiq7.github.io](https://hamidshafiq7.github.io/)`)
 
 Personal cybersecurity portfolio and résumé engineered for GitHub Pages (`HTML5`, `CSS3`, `Vanilla JS` — zero build steps or external frameworks required).
 
