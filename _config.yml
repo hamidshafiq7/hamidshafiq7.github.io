@@ -1,7 +1,0 @@
-# GitHub Pages configuration
-# Pure static HTML/CSS/JS — no Jekyll theme
-exclude:
-  - README.md
-  - "*.sh"
-
-plugins: []
